@@ -172,6 +172,51 @@ AI tools bahut tez badalte hain. Notes AI ki madad se likhe gaye hain jiska know
 
 ---
 
+## 📝 Complete Revision Notes
+
+### Tools aur unka kaam
+
+| Tool | Kaam | Check command |
+|---|---|---|
+| Python 3.11+ | Code chalane wali language | `python --version` |
+| VS Code | Code editor (+ Python, Jupyter extensions) | `code .` se folder kholo |
+| Git | Code ke checkpoints (version control) | `git --version` |
+| GitHub | Online code storage + portfolio | browser me github.com |
+| WSL2 (Windows) | Windows ke andar Linux | `wsl --install` |
+
+### Git ke 4 shabd
+- **Clone:** GitHub repo ki copy apne computer pe laana.
+- **Add:** Badli hui files ko "next checkpoint" me shamil karna.
+- **Commit:** Checkpoint save karna (computer pe).
+- **Push:** Checkpoint GitHub pe bhejna.
+
+### Tracker commands
+
+| Command | Kab |
+|---|---|
+| `python tracker/progress.py` | Status dekhna |
+| `python tracker/progress.py log <ID> <DAY> "note"` | Har Day ke end me |
+| `python tracker/progress.py done <ID>` | Chapter complete (badge!) |
+| `python tracker/progress.py freeze` | Hafte me 1 baar, mushkil din pe |
+
+### Daily ritual
+`📖 Padho → 💻 Karo → 📝 Log → 💾 Commit → ☁️ Push → 🔥 Streak +1`
+
+### ⚠️ Common galtiyan
+1. Windows pe "Add python.exe to PATH" tick na karna.
+2. Mac/Linux pe `python` ki jagah `python3` likhna padta hai, ye bhool jaana.
+3. `git push` se pehle `git add` aur `git commit` na karna.
+4. GitHub password se push karne ki koshish (ab browser sign-in ya Personal Access Token chahiye).
+
+### 🔑 Yaad rakhne wali 5 baatein
+1. Roz 2 ghante: 1 padho, 1 karo.
+2. Copy-paste nahi, type karo.
+3. 20 minute khud try, phir hint lo.
+4. Streak toote to kal se phir shuru.
+5. Code error de to official docs verify karo.
+
+---
+
 ## 🧠 Quiz Time
 
 **Q1.** Commit aur push me kya fark hai?

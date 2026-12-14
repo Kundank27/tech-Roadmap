@@ -53,6 +53,7 @@ Saare chapter badges ki list: [tracker/badges.csv](tracker/badges.csv)
 |---|---|
 | 🎬 Kahani | Ek chhoti si story/example jisse topic "kyun" samajh aaye |
 | 📅 Day-wise lessons | Har din: 📖 Samjho → 💻 Code karo → 🧪 Khud karo (mission) |
+| 📝 Complete Revision Notes | Poore chapter ke notes ek jagah: definitions, syntax, formulas, cheat-sheet, common galtiyan. Exam/interview se pehle sirf ye padho |
 | 🧠 Quiz | 5-8 sawal, answers chhupe hue (click karke dekho) |
 | 👾 Boss Fight | Chapter ka mini project |
 | 💼 Interview Corner | Ye topic interview me kaise poocha jaata hai |

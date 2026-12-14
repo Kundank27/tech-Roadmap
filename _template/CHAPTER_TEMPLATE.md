@@ -42,6 +42,27 @@ expected output
 
 ---
 
+## 📝 Complete Revision Notes
+
+> Standalone notes: sirf ye padh ke poora chapter revise ho jaye.
+
+### 1. <Concept>
+- **Definition:** ...
+- Syntax / command / formula ...
+
+### Cheat-sheet
+
+| Cheez | Kya karti hai | Example |
+|---|---|---|
+
+### ⚠️ Common galtiyan
+1. ...
+
+### 🔑 Yaad rakhne wali 5 baatein
+1. ...
+
+---
+
 ## 🧠 Quiz Time
 
 **Q1.** <question>
