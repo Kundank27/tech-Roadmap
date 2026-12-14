@@ -120,9 +120,9 @@ Length: aam taur pe 400-900 lines per chapter. Quality > padding.
 
 ## 📊 Status (14 Dec 2026)
 
-**Bane hue (35/73):** L0-CH00, L1-CH01, L1-CH02, L1-CH03, L1-CH04, L1-CH05, L1-CH06, L1-CH07, L1-CH08, L1-CH09, L1-CH10, L1-CH11, L1-CH12, L1-CH13, L1-CH14, L1-CH15, L1-CH16, L1-CH17, L1-CH18, L2-CH01, L2-CH02, L2-CH03, L2-CH04, L2-CH05, L2-CH09, L2-CH10, L3-CH01, L3-CH09, L3-CH10, L4-CH01, L4-CH09, C-CH01, C-CH02, C-CH03, C-CH04
+**Bane hue (38/73):** L0-CH00, L1-CH01, L1-CH02, L1-CH03, L1-CH04, L1-CH05, L1-CH06, L1-CH07, L1-CH08, L1-CH09, L1-CH10, L1-CH11, L1-CH12, L1-CH13, L1-CH14, L1-CH15, L1-CH16, L1-CH17, L1-CH18, L2-CH01, L2-CH02, L2-CH03, L2-CH04, L2-CH05, L2-CH06, L2-CH07, L2-CH08, L2-CH09, L2-CH10, L3-CH01, L3-CH09, L3-CH10, L4-CH01, L4-CH09, C-CH01, C-CH02, C-CH03, C-CH04
 
-## 📋 Bache hue chapters (38), har ek me kya cover karna hai
+## 📋 Bache hue chapters (35), har ek me kya cover karna hai
 
 ### Level 1: Foundation (`01-level-1-foundation/`)
 - [x] `ch05-strings-files-json-errors.md` (L1-CH05):
@@ -205,14 +205,14 @@ Length: aam taur pe 400-900 lines per chapter. Quality > padding.
   - dropout/regularization/early stopping, vanishing gradients
   - NumPy NN jo XOR seekhe
   - **Boss:** make_moons + decision boundary plot
-- [ ] `ch06-pytorch-basics.md` (L2-CH06):
+- [x] `ch06-pytorch-basics.md` (L2-CH06):
   - tensors, device (Colab GPU), autograd, nn.Module
   - loss/optimizer, training loop, Dataset/DataLoader, eval mode, state_dict
   - **Boss:** FashionMNIST classifier, >85% accuracy
-- [ ] `ch07-dsa-linked-list-stack-queue.md` (L2-CH07):
+- [x] `ch07-dsa-linked-list-stack-queue.md` (L2-CH07):
   - linked list (train coaches), stack (plates), queue (ticket line), deque, monotonic stack
   - LeetCode: #206, #21, #141, #876, #20, #155, #232, #739, #2, #19
-- [ ] `ch08-dsa-trees-recursion.md` (L2-CH08):
+- [x] `ch08-dsa-trees-recursion.md` (L2-CH08):
   - recursion (base case, call stack), binary tree, DFS pre/in/post, BFS, BST
   - LeetCode: #104, #226, #100, #101, #102, #98, #235, #230, #543
 - [ ] `ch11-llm-andar-se-kaise-kaam-karta-hai.md` (L2-CH11):

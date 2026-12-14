@@ -878,7 +878,7 @@ Distribution → histogram (ya box plot). Rishta → scatter plot (+ `corr()`).
 4. Cleaning: dates convert, missing values handle (aur **kyun** wo strategy chuni, likho), duplicates.
 5. Kam se kam 5 charts: 1 line (trend), 1 bar, 1 histogram, 1 scatter, 1 box plot ya pivot heatmap (`ax.imshow` + colorbar). Har chart ka title + labels.
 6. Har sawal ka jawab groupby/merge/pivot se nikalo.
-7. `REPORT.md` me: "Top 5 insights" bullets + charts ki images (`![](charts/line.png)`) + "Next steps / limitations".
+7. `REPORT.md` me: "Top 5 insights" bullets + charts ki images (markdown image syntax: `![chart](charts/<naam>.png)`) + "Next steps / limitations".
 
 **Done ki pehchaan (acceptance criteria):**
 - [ ] 5+ charts PNG me `charts/` folder me save, sab pe title + axis labels

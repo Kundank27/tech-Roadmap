@@ -351,7 +351,7 @@ Ye **probability kam karta hai, zero nahi.** Isliye output pe bhi check lagao (D
 ### 🧪 Khud karo (Mission)
 
 - [ ] `rag_acl.py` me `"finance"` group aur 2 naye chunks add karo; ek user jo `["hr", "finance"]` dono me hai uska test likho
-- [ ] Ek function `strip_external_images(md: str, allowed_domains: set) -> str` likho jo markdown `![..](url)` me se non-allowlisted URLs hata de (regex)
+- [ ] Ek function `strip_external_images(md: str, allowed_domains: set) -> str` likho jo markdown `![..](<url>)` me se non-allowlisted URLs hata de (regex)
 - [ ] `get_order(order_id, session_user_id)` function likho jo order ka owner check kare; IDOR test case likho jahan dusre ka order_id diya gaya
 - [ ] 🌶️ Socho aur likho: agar semantic cache (L4-CH05) me cache key sirf query text hai, to cross-user leak kaise hoga? Fix design karo.
 
