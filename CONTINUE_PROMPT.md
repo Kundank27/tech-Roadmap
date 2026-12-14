@@ -120,34 +120,34 @@ Length: aam taur pe 400-900 lines per chapter. Quality > padding.
 
 ## 📊 Status (14 Dec 2026)
 
-**Bane hue (21/73):** L0-CH00, L1-CH01, L1-CH02, L1-CH03, L1-CH04, L1-CH10, L1-CH11, L1-CH12, L2-CH01, L2-CH02, L2-CH09, L2-CH10, L3-CH01, L3-CH09, L3-CH10, L4-CH01, L4-CH09, C-CH01, C-CH02, C-CH03, C-CH04
+**Bane hue (26/73):** L0-CH00, L1-CH01, L1-CH02, L1-CH03, L1-CH04, L1-CH05, L1-CH06, L1-CH07, L1-CH08, L1-CH09, L1-CH10, L1-CH11, L1-CH12, L2-CH01, L2-CH02, L2-CH09, L2-CH10, L3-CH01, L3-CH09, L3-CH10, L4-CH01, L4-CH09, C-CH01, C-CH02, C-CH03, C-CH04
 
-## 📋 Bache hue chapters (52), har ek me kya cover karna hai
+## 📋 Bache hue chapters (47), har ek me kya cover karna hai
 
 ### Level 1: Foundation (`01-level-1-foundation/`)
-- [ ] `ch05-strings-files-json-errors.md` (L1-CH05):
+- [x] `ch05-strings-files-json-errors.md` (L1-CH05):
   - string methods deep + slicing + split/join, pathlib, open/with
   - text/CSV/JSON read-write
   - try/except/else/finally, raise, custom exceptions, datetime
   - **Boss:** CLI Expense Tracker (functions version), JSON me save, argparse ke saath
-- [ ] `ch06-oop-classes-objects.md` (L1-CH06):
+- [x] `ch06-oop-classes-objects.md` (L1-CH06):
   - class/object (blueprint analogy), `__init__`/self, inheritance + super()
   - polymorphism, encapsulation, @property
   - dunder methods (`__str__`, `__repr__`, `__eq__`, `__len__`), @dataclass, composition vs inheritance
   - frameworks (FastAPI, PyTorch, LangChain) class-based kyun hain
   - **Boss:** Expense Tracker ko `Expense` dataclass + `ExpenseTracker` class me refactor karo
-- [ ] `ch07-pro-python-setup.md` (L1-CH07):
+- [x] `ch07-pro-python-setup.md` (L1-CH07):
   - venv, pip, requirements.txt, uv (verify)
   - .env + python-dotenv + .gitignore
   - project structure (src/, tests/), type hints, ruff, pytest, logging, VS Code debugger
   - **Boss:** tracker ko tests aur README ke saath package karo
-- [ ] `ch08-git-aur-github.md` (L1-CH08):
+- [x] `ch08-git-aur-github.md` (L1-CH08):
   - init/add/commit/status/log/diff, .gitignore
   - branching, merge, merge conflict (jaan boojh ke banao aur fix karo)
   - clone/push/pull/fetch, PR workflow, forks, achhe commit messages
   - secret commit ho jaaye to pehle rotate karo
   - **Boss:** feature branch + PR + conflict resolve
-- [ ] `ch09-linux-command-line.md` (L1-CH09):
+- [x] `ch09-linux-command-line.md` (L1-CH09):
   - Linux kyun (servers), WSL2, navigation, file ops, permissions/chmod
   - pipes & redirects, grep/find/wc/sort/uniq
   - processes (ps/top/kill), env vars & PATH, ssh + ssh-keygen, bash scripts, cron
