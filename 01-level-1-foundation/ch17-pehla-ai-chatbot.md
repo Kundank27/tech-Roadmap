@@ -953,6 +953,8 @@ Tests bina API call, bina internet, bina paise, aur **predictable output** ke ch
 
 > Commit karo: `git add projects/ch17-chatbot && git commit -m "Boss fight: Dost Bot 2.0 chatbot" && git push`
 
+> 🌟 **Signature Project unlock:** Dost Bot **🤖 JARVIS (#1) ka v0** hai. Level 3 me ise tools (reminders, web search), long-term memory aur awaaz milegi! [Signature Projects](../projects/SIGNATURE_PROJECTS.md)
+
 ---
 
 ## 💼 Interview Corner

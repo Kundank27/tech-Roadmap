@@ -37,6 +37,26 @@ Poore rules: [00-start-here/ch00-setup-aur-game-rules.md](00-start-here/ch00-set
 
 ---
 
+## 🌟 Signature Projects: jo boring nahi hone denge
+
+Hum sirf calculator aur basic chatbot nahi banayenge. **Real-world projects** banayenge, jo har level ke saath naya version paate hain (v0 → v3):
+
+| # | Project | Kya karta hai | Skills |
+|---|---|---|---|
+| 1 | 🤖 **JARVIS Personal Assistant** | Voice commands, reminders, web information aur AI responses | Python, LLM API, Speech, Tool Calling |
+| 2 | 📄 **Chat With Your Documents** | PDF upload karo, sawal poochho; jawab document se, citations ke saath | RAG, Embeddings, Vector DB, FastAPI |
+| 3 | 📊 **AI Data Analyst** | CSV ya database se normal English me sawal → SQL, results aur charts | Python, Pandas, SQL, LLM, Data Visualization |
+| 4 | 💼 **AI Job Application Assistant** | Resume vs job description: missing skills aur improvement suggestions | NLP, LLM, RAG, Structured Outputs |
+| 5 | 🎧 **AI Customer Support Agent** | Customer ke sawal, API se order status, support tickets banana | Agents, APIs, Database, Tool Calling |
+| 6 | 🎤 **AI Interview Coach** | Mock interview: sawal, tumhara jawab, score + feedback | Structured Outputs, LLM-as-judge, Speech |
+| 7 | 📚 **Padhai Buddy** | Lecture audio/transcript → notes, flashcards, quiz | Speech-to-Text, Summarization, RAG |
+| 8 | 💸 **Paisa Buddy** | UPI SMS, statement, bill photo → kharche ki insights, voice query | Structured Outputs, Vision, Tool Use, Privacy |
+| 9 | 🧑‍💻 **AI Code Reviewer Bot** | Har Pull Request pe AI review comments | Git, LLM API, CI/CD, AI Security |
+
+Har project ka version ladder (kaunse chapter ke baad kya banana hai), architecture, safety notes aur resume bullet: 👉 **[projects/SIGNATURE_PROJECTS.md](projects/SIGNATURE_PROJECTS.md)**
+
+---
+
 ## 🎖️ Ranks (XP se badhte hain)
 
 🥚 Noob Explorer → 🐣 Code Cadet → 🧑‍💻 Python Warrior → 📊 Data Knight → 🤖 AI Builder → 🧠 GenAI Engineer → 🏛️ LLM Architect → 👑 AI Legend

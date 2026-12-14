@@ -885,6 +885,8 @@ LEFT JOIN me Kabir ki ek row bani (order columns NULL). `COUNT(*)` rows ginta ha
 
 > Project ko `projects/sql-sales-analysis/` me rakho, README likho, commit + push karo.
 
+> 🌟 **Signature Project unlock:** Ye report **📊 AI Data Analyst (#3) ka v0** hai. Level 2 me yahi sawal normal English me poochhoge aur AI khud SQL likhega, chalayega aur chart banayega! [Signature Projects](../projects/SIGNATURE_PROJECTS.md)
+
 ---
 
 ## 💼 Interview Corner

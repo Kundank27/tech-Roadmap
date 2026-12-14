@@ -614,6 +614,8 @@ TTS markdown symbols ko bhi bol sakta hai ya ajeeb pauses deta hai. Voice ke liy
 
 > Project ko `projects/ch10-bill-buddy/` me rakho, README likho, commit + push karo.
 
+> 🌟 **Signature Project unlock:** Bill Buddy **💸 Paisa Buddy (#8) ka v2** hai! Aur ye speech skills **🤖 JARVIS (#1) v2** (voice), **🎤 AI Interview Coach (#6) v2** aur **📚 Padhai Buddy (#7) v2** unlock karti hain. [Signature Projects](../projects/SIGNATURE_PROJECTS.md)
+
 ---
 
 ## 💼 Interview Corner

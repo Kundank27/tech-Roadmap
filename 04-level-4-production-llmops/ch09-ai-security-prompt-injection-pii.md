@@ -1040,6 +1040,8 @@ ASR = successful attacks / total attacks. Kaafi nahi kyunki bot sab kuch refuse 
 
 > Project ko `projects/kavach/` me rakho, README likho, commit + push karo.
 
+> 🌟 **Signature Project unlock:** Ye security layer har Signature Project ke v3 me lagao, khaaskar **🤖 JARVIS (#1)** (web pages me chhupe instructions) aur **🧑‍💻 AI Code Reviewer Bot (#9)** (PR me chhupe instructions). [Signature Projects](../projects/SIGNATURE_PROJECTS.md)
+
 ---
 
 ## 💼 Interview Corner

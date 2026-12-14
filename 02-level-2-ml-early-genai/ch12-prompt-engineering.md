@@ -822,6 +822,8 @@ Nahi! Ye "vibe check" hai. Poore **test set** pe baseline vs naya version ka met
 
 > Commit karo: `git add projects/ch12-review-radar && git commit -m "Boss fight: Review Radar prompt lab" && git push`
 
+> 🌟 **Signature Project unlock:** Structured outputs + evals aa gaye! Ab ye v1 bana sakte ho: **💼 AI Job Application Assistant (#4)**, **📊 AI Data Analyst (#3)** (text-to-SQL), **💸 Paisa Buddy (#8)** (UPI SMS → categories). [Signature Projects](../projects/SIGNATURE_PROJECTS.md)
+
 ---
 
 ## 💼 Interview Corner

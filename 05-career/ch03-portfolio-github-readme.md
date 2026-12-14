@@ -69,6 +69,8 @@ GitHub profile pe tum **6 tak repos pin** kar sakte ho. Rule: **quality > quanti
 
 Month 6 me (jab ye chapter karoge) Capstone ready nahi hoga. Koi baat nahi! Abhi **PDF Q&A Bot** ([L2-CH16](../02-level-2-ml-early-genai/ch16-boss-pdf-qa-bot-simple-rag.md)) aur pehla chatbot ([L1-CH17](../01-level-1-foundation/ch17-pehla-ai-chatbot.md)) pin karo. Jaise naye projects bante jaayein, purane **replace** karte jao. Portfolio ek living cheez hai. 🌱
 
+> 🌟 **Aur options chahiye?** [Signature Projects](../projects/SIGNATURE_PROJECTS.md) me 9 real-world projects hain (JARVIS, Chat With Your Documents, AI Data Analyst, AI Job Application Assistant, AI Customer Support Agent, ...), har ek v0 → v3 tak grow karta hai. Ek "personality" project chuno aur use pinned repos me jagah do: interview me sabse zyada baat usi pe hogi.
+
 **Repo hygiene checklist (har pinned repo ke liye):**
 - Repo naam clear: `enterprise-doc-assistant`, na ki `project3` ya `test-final`
 - **Description** (repo ke upar 1 line) + **topics/tags** (`rag`, `llm`, `fastapi`, `langgraph`) bharo: GitHub search me dikhte ho

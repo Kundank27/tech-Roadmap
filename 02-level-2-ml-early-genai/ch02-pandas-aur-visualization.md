@@ -891,6 +891,8 @@ Distribution → histogram (ya box plot). Rishta → scatter plot (+ `corr()`).
 
 > Project ko `projects/l2-ch02-eda-report/` me rakho, README likho, commit + push karo.
 
+> 🌟 **Signature Project unlock:** Ye EDA skills **📊 AI Data Analyst (#3)** ki neev hain: AI jo SQL aur charts banayega, unhe check karne ki samajh yahin se aati hai. [Signature Projects](../projects/SIGNATURE_PROJECTS.md)
+
 ---
 
 ## 💼 Interview Corner

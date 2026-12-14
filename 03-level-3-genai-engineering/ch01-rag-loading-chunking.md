@@ -800,6 +800,8 @@ Fayda: retrieval precision (sharp match), kam prompt tokens. Nuksaan: context ad
 
 > Project ko `projects/chunk-lab/` me rakho, README likho, commit + push karo.
 
+> 🌟 **Signature Project unlock:** Ye chunking **📄 Chat With Your Documents (#2) v2** aur **📚 Padhai Buddy (#7) v2** (lambe lectures) me seedha kaam aayegi. [Signature Projects](../projects/SIGNATURE_PROJECTS.md)
+
 ---
 
 ## 💼 Interview Corner

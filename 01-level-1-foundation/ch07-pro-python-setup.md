@@ -770,6 +770,8 @@ Taaki tests tumhara asli data na mitaayein/badlein, har test fresh state se chal
 
 > Project ko `projects/expense-tracker/` me rakho, README likho, commit + push karo.
 
+> 🌟 **Signature Project unlock:** Ye Expense Tracker **💸 Paisa Buddy (#8) ka v0** hai! Aage ye UPI SMS samjhega, bill ki photo padhega aur voice se jawab dega. Poora safar: [Signature Projects](../projects/SIGNATURE_PROJECTS.md)
+
 ---
 
 ## 💼 Interview Corner

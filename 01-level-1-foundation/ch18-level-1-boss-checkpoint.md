@@ -621,6 +621,8 @@ Default label "technical" tha, to jo bhi ticket kisi rule se match nahi hua, wo 
 
 > Commit karo: `git add projects/level1-capstone && git commit -m "Level 1 capstone: Smart Ticket Desk" && git push` 🚀
 
+> 🌟 **Signature Project unlock:** Smart Ticket Desk **🎧 AI Customer Support Agent (#5) ka v0** hai, jo L4 ke Capstone tak production multi-agent system ban jaayega! [Signature Projects](../projects/SIGNATURE_PROJECTS.md)
+
 ---
 
 ## 💼 Interview Corner

@@ -996,6 +996,8 @@ Items shift ho gaye, to kuch items page 3 pe dobara dikhenge (duplicate) ya miss
 
 > Project ko `projects/chai-gpt-api/` me rakho, README likho, commit + push karo.
 
+> 🌟 **Signature Project unlock:** Ye streaming API pattern **🤖 JARVIS (#1) v3** aur **📄 Chat With Your Documents (#2) v3** ka backend banega. [Signature Projects](../projects/SIGNATURE_PROJECTS.md)
+
 ---
 
 ## 💼 Interview Corner

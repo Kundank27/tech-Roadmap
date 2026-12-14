@@ -36,6 +36,7 @@ Har section me kya hona chahiye:
 - **📝 Complete Revision Notes:** standalone notes, taaki learner bina Days dobara padhe poora chapter revise kar sake. Isme ho: har key concept ki 1-3 line definition, syntax/commands/formulas, ek cheat-sheet table, "⚠️ Common galtiyan" list, aur "🔑 Yaad rakhne wali 5 baatein". Lagbhag 60-120 lines.
 - **🧠 Quiz:** 5-8 sawal (concept, "output kya aayega", "bug dhundho" ka mix). Har answer `<details><summary>Answer dekho 👀</summary> ... </details>` me.
 - **👾 Boss Fight:** Mission, Steps, acceptance-criteria checkboxes, 🌶️ Bonus. Project `projects/<name>/` me save ho.
+- **🌟 Signature Projects:** `projects/SIGNATURE_PROJECTS.md` me 9 bade real-world projects hain (JARVIS, Chat With Your Documents, AI Data Analyst, AI Job Application Assistant, AI Customer Support Agent, AI Interview Coach, Padhai Buddy, Paisa Buddy, AI Code Reviewer Bot), har ek ka version ladder chapters se juda hai. Agar chapter kisi project ka version unlock karta hai (neeche list me "🌟" hint), to Boss Fight ko us version ke saath align karo, aur Boss Fight ke commit line ke baad (Interview Corner se pehle) ek line do: `> 🌟 **Signature Project unlock:** ... [Signature Projects](../projects/SIGNATURE_PROJECTS.md)`.
 - **🏅 Achievement:** ASCII box, `python tracker/progress.py done <ID>`, aur git commit/push command.
 - **Math intuition** jahan relevant ho: intuition + chhota numeric example + code, heavy derivation nahi.
 - **💼 Interview Corner:**
@@ -231,6 +232,7 @@ Length: aam taur pe 400-900 lines per chapter. Quality > padding.
   - provider-agnostic wrapper, retries, cost calculator, prompt caching, batches
   - **Boss:** multi-provider CLI
 - [ ] `ch14-embeddings-semantic-search.md` (L2-CH14):
+  - 🌟 Boss = AI Customer Support Agent v0.5 (FAQ brain) + Chat With Your Documents v0.5
   - sentence-transformers, normalize, cosine, NumPy top-k
   - keyword vs semantic search, simple evaluation
   - **Boss:** FAQ semantic search (~30 FAQs)
@@ -240,6 +242,7 @@ Length: aam taur pe 400-900 lines per chapter. Quality > padding.
   - API versioning, rate limiting (fixed/sliding window, token bucket, pure Python me implement karo)
   - CORS, FastAPI protected endpoint
 - [ ] `ch16-boss-pdf-qa-bot-simple-rag.md` (L2-CH16), 5 din:
+  - 🌟 Boss = Chat With Your Documents v1; bonus: Job Assistant v2 (resume vs saved JDs)
   - pypdf load, chunk with overlap, sentence-transformers embed, NumPy/FAISS store
   - top-k retrieve, grounded prompt ("I don't know" handling)
   - Claude answer with page sources, CLI → Streamlit/Gradio
@@ -266,25 +269,30 @@ Length: aam taur pe 400-900 lines per chapter. Quality > padding.
   - LangChain (LCEL, retrievers), LlamaIndex (index, query engine)
   - ek hi mini-RAG teeno tareeke se, pros/cons, lock-in
 - [ ] `ch05-function-calling-tool-use.md` (L3-CH05):
+  - 🌟 Boss = JARVIS v1 ya AI Customer Support Agent v1 (search_faq, get_order_status, create_ticket); Data Analyst v2 / Paisa Buddy v2 unlock
   - concept (manager delegates), JSON schema
   - full manual Claude tool-use loop, parallel tool calls, is_error, strict
   - security (validate, allowlist, never eval), tool design
   - MCP (Model Context Protocol) intro
 - [ ] `ch06-ai-agents-react-planning-memory.md` (L3-CH06):
+  - 🌟 JARVIS v2 (planning + long-term memory)
   - workflow vs agent, ReAct, plan-and-execute, reflection
   - memory types, stopping conditions, cost limits, human-in-the-loop
   - scratch se ReAct research agent with Claude tools
 - [ ] `ch07-multi-agent-langgraph-crewai-autogen.md` (L3-CH07):
+  - 🌟 AI Customer Support Agent v2 (router → FAQ / order / escalation agents)
   - multi-agent kab madad karta hai, kab nuksan
   - patterns: supervisor, router, hierarchical, debate
   - LangGraph (state/nodes/edges/checkpointing), CrewAI, AutoGen → Microsoft Agent Framework (verify)
   - plain Python supervisor-worker → LangGraph version
 - [ ] `ch08-open-source-models-quantization.md` (L3-CH08):
+  - 🌟 Paisa Buddy v3 (local model, data device se bahar nahi)
   - Llama, Mistral, Qwen, Gemma, DeepSeek, Phi; licenses
   - HF transformers pipeline, Ollama, llama.cpp + GGUF
   - quantization (FP16/INT8/4-bit, NF4, GPTQ, AWQ) memory math ke saath
   - self-host vs API tradeoff table
 - [ ] `ch11-evaluation-ragas-llm-judge.md` (L3-CH11):
+  - 🌟 eval sets: Chat With Docs v2, Data Analyst v3 (execution accuracy), Interview Coach v3 (judge calibration), Code Reviewer v3
   - golden datasets, faithfulness / answer relevancy / context precision / context recall
   - RAGAS (verify)
   - LLM-as-judge (rubrics, pairwise, biases), hallucination detection
@@ -307,6 +315,7 @@ Length: aam taur pe 400-900 lines per chapter. Quality > padding.
   - recursion → memo → tabulation
   - LeetCode: #70, #198, #322, #300, #62, #1143, #72, #416, #139
 - [ ] `ch16-boss-enterprise-document-assistant.md` (L3-CH16), 7 din:
+  - 🌟 = Chat With Your Documents v3
   - multi-doc ingestion + metadata, per-group access control
   - vector DB, reranking, citations, FastAPI streaming
   - SQLite logging (query/answer/latency/tokens/cost)
@@ -329,6 +338,7 @@ Length: aam taur pe 400-900 lines per chapter. Quality > padding.
   - kubectl, kind/minikube, Helm
   - FastAPI app ke liye full YAML
 - [ ] `ch04-cicd-for-llm-apps.md` (L4-CH04):
+  - 🌟 AI Code Reviewer Bot v2 (GitHub Action on PRs)
   - GitHub Actions (ruff, pytest, image build/push, deploy)
   - CI me eval-gate, CI secrets, dev/staging/prod
   - blue-green/canary/rollback, prompt/model/dataset versioning
@@ -371,6 +381,7 @@ Length: aam taur pe 400-900 lines per chapter. Quality > padding.
   - 5 walkthroughs: (a) 50k-employee enterprise RAG, (b) support agent + human handoff, (c) code assistant, (d) document intelligence (invoice/contract), (e) LLM gateway (routing, rate limits, caching, cost tracking, fallbacks)
   - follow-up questions
 - [ ] `ch14-capstone-multi-agent-platform.md` (L4-CH14), 14 din:
+  - 🌟 = AI Customer Support Agent v3 (production platform)
   - "Enterprise Knowledge + Action Assistant": supervisor agent → RAG / SQL / action agents
   - FastAPI async + streaming, auth
   - Docker compose → K8s/cloud, CI/CD with eval gate
@@ -382,6 +393,7 @@ Length: aam taur pe 400-900 lines per chapter. Quality > padding.
 
 ### Career (`05-career/`)
 - [ ] `ch05-interview-strategy-salary-negotiation.md` (C-CH05):
+  - 🌟 AI Interview Coach se mock interviews practice
   - India MNC/GCC interview loops (OA, DSA, ML/GenAI, system design, project deep dive, HR)
   - 8-week prep plan, STAR examples
   - CTC structure (fixed, variable, joining bonus, RSU/ESOP), negotiation scripts, offer comparison

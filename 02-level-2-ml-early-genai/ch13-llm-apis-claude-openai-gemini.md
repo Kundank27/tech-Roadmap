@@ -854,6 +854,8 @@ Prompts aur output format doosre model pe bhi **eval** se test (behaviour alag h
 
 > Commit karo: `git add projects/ch13-llm-cli && git commit -m "Boss fight: LLM Swiss Knife multi-provider CLI" && git push`
 
+> 🌟 **Signature Project unlock:** API engineering pakki! Ab v1 unlock: **🎤 AI Interview Coach (#6)**, **📚 Padhai Buddy (#7)** (batches se sasta), **🧑‍💻 AI Code Reviewer Bot (#9)** (`git diff` → review comments). [Signature Projects](../projects/SIGNATURE_PROJECTS.md)
+
 ---
 
 ## 💼 Interview Corner

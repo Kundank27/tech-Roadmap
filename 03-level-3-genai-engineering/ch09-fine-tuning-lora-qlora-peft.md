@@ -873,6 +873,8 @@ Fayda: inference me koi extra adapter compute nahi, normal model ki tarah deploy
 
 > Project ko `projects/ch09-finetune/` me rakho, README likho, commit + push karo.
 
+> 🌟 **Signature Project unlock:** Ye fine-tuned tone **🎧 AI Customer Support Agent (#5) v2** me optional upgrade ki tarah lagao. [Signature Projects](../projects/SIGNATURE_PROJECTS.md)
+
 ---
 
 ## 💼 Interview Corner
