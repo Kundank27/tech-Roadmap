@@ -1,0 +1,74 @@
+chapter_id,title,days,badge,xp
+L0-CH00,Setup aur Game ke Rules,2,🎮 Game Starter,50
+L1-CH01,Python ka Pehla Kadam,4,🐣 Hello World Hero,100
+L1-CH02,Decisions aur Loops,4,🔁 Loop Master,100
+L1-CH03,Collections: list tuple set dict,5,🎒 Collector,100
+L1-CH04,Functions aur Modules,4,🧩 Function Fixer,100
+L1-CH05,Strings Files JSON aur Errors,5,📁 File Ninja,100
+L1-CH06,OOP: Classes aur Objects,5,🏗️ Class Architect,100
+L1-CH07,Pro Python Setup,3,🧰 Toolsmith,100
+L1-CH08,Git aur GitHub,4,🌿 Branch Boss,100
+L1-CH09,Linux Command Line,4,🐧 Terminal Tamer,100
+L1-CH10,SQL Basics,5,🗄️ Query Champion,100
+L1-CH11,Internet kaise baat karta hai: HTTP REST FastAPI,5,🌐 API Explorer,100
+L1-CH12,Math 1: Vectors aur Matrices,3,📐 Vector Voyager,100
+L1-CH13,Math 2: Probability aur Statistics,3,🎲 Chance Champion,100
+L1-CH14,DSA 1: Big-O Arrays Hashmaps,4,⚡ Hashmap Hero,100
+L1-CH15,DSA 2: Two Pointers Sliding Window Sorting Binary Search,4,🎯 Pointer Pro,100
+L1-CH16,Machine Learning ka Intro,4,🤖 ML Rookie,100
+L1-CH17,Pehla AI Chatbot,5,💬 Bot Builder,200
+L1-CH18,Level 1 Boss Checkpoint,3,🏆 Foundation Finisher,500
+L2-CH01,NumPy,3,🔢 Array Ace,100
+L2-CH02,Pandas aur Data Visualization,5,🐼 Panda Tamer,100
+L2-CH03,scikit-learn Workflow,5,🧪 Model Maker,100
+L2-CH04,Math 3: Loss Gradient Descent Backprop,4,⛰️ Gradient Climber,100
+L2-CH05,Neural Networks,4,🧠 Neuron Wrangler,100
+L2-CH06,PyTorch Basics,5,🔥 Torch Bearer,100
+L2-CH07,DSA 3: Linked List Stack Queue,4,🔗 Chain Linker,100
+L2-CH08,DSA 4: Trees aur Recursion,5,🌳 Tree Climber,100
+L2-CH09,Tokens aur Embeddings,3,🔤 Token Tinker,100
+L2-CH10,Transformers aur Attention,5,👀 Attention Seeker,100
+L2-CH11,LLM andar se kaise kaam karta hai,4,🦙 LLM Whisperer,100
+L2-CH12,Prompt Engineering,4,✍️ Prompt Smith,100
+L2-CH13,LLM APIs: Claude OpenAI Gemini,4,🔌 API Alchemist,100
+L2-CH14,Embeddings aur Semantic Search,4,🧭 Similarity Seeker,100
+L2-CH15,Backend Security: Auth JWT Rate Limiting,4,🔐 Gatekeeper,100
+L2-CH16,Boss Project: PDF Q&A Bot (Simple RAG),5,📄 RAG Rookie,200
+L2-CH17,Level 2 Boss Checkpoint,2,🏆 Intermediate Graduate,500
+L3-CH01,RAG 1: Loading aur Chunking,4,✂️ Chunk Chef,100
+L3-CH02,RAG 2: Vector Databases,5,🗃️ Vector Vault Keeper,100
+L3-CH03,RAG 3: Retrieval Reranking Citations,4,🎯 Retrieval Ranger,100
+L3-CH04,LangChain vs LlamaIndex,4,🦜 Framework Navigator,100
+L3-CH05,Function Calling aur Tool Use,4,🛠️ Tool Tamer,100
+L3-CH06,AI Agents: ReAct Planning Memory,5,🕵️ Agent Architect,100
+L3-CH07,Multi-Agent Systems: LangGraph CrewAI AutoGen,5,👥 Squad Leader,100
+L3-CH08,Open-Source Models aur Quantization,5,🦙 Open Source Hero,100
+L3-CH09,Fine-Tuning: LoRA QLoRA PEFT,6,🎛️ Fine-Tune Tuner,100
+L3-CH10,Multimodal: Vision aur Speech,3,👁️ Multimodal Maven,100
+L3-CH11,Evaluation: RAGAS LLM-as-Judge Golden Datasets,5,📏 Eval Expert,100
+L3-CH12,Guardrails aur Safety,3,🛡️ Guardian,100
+L3-CH13,Responsible AI aur Compliance,3,⚖️ Ethics Champion,100
+L3-CH14,DSA 5: Graphs,5,🕸️ Graph Explorer,100
+L3-CH15,DSA 6: Dynamic Programming,6,🧮 DP Dynamo,100
+L3-CH16,Boss Project: Enterprise Document Assistant,7,🏢 Enterprise Builder,300
+L3-CH17,Level 3 Boss Checkpoint,3,🏆 GenAI Engineer,500
+L4-CH01,Async FastAPI Streaming Queues,5,⚡ Async Avenger,100
+L4-CH02,Docker,4,🐳 Container Captain,100
+L4-CH03,Kubernetes,5,☸️ Kube Commander,100
+L4-CH04,CI/CD for LLM Apps,4,🚀 Pipeline Pilot,100
+L4-CH05,LLMOps: Serving Caching Cost Latency,6,🏎️ Speed Optimizer,100
+L4-CH06,Observability aur Tracing,4,🔭 Trace Detective,100
+L4-CH07,Cloud AI Services,5,☁️ Cloud Conqueror,100
+L4-CH08,Data Pipelines: Spark Airflow Data Versioning,5,🌊 Pipeline Plumber,100
+L4-CH09,AI Security: Prompt Injection PII Red-Teaming,5,🥷 Red Team Ninja,100
+L4-CH10,Advanced RAG: Hybrid GraphRAG Multi-hop,5,🧠 RAG Grandmaster,100
+L4-CH11,Evaluation at Scale aur A/B Testing,4,📊 Experiment Scientist,100
+L4-CH12,Advanced Responsible AI aur EU AI Act,3,📜 Compliance Captain,100
+L4-CH13,GenAI System Design Interviews,6,🏛️ System Architect,200
+L4-CH14,Capstone: Production Multi-Agent Platform,14,👑 Capstone Legend,1000
+L4-CH15,Final Boss Checkpoint,2,🏆 LLM Engineer Ready,500
+C-CH01,Monthly Study Plan,1,🗓️ Planner Pro,50
+C-CH02,Certifications,1,🎓 Cert Strategist,50
+C-CH03,Portfolio aur GitHub README,2,🖼️ Portfolio Pro,100
+C-CH04,Resume aur LinkedIn,2,📝 Profile Polisher,100
+C-CH05,Interview Strategy aur Salary Negotiation,2,🤝 Offer Closer,200
