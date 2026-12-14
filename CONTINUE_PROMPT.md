@@ -120,9 +120,9 @@ Length: aam taur pe 400-900 lines per chapter. Quality > padding.
 
 ## 📊 Status (14 Dec 2026)
 
-**Bane hue (26/73):** L0-CH00, L1-CH01, L1-CH02, L1-CH03, L1-CH04, L1-CH05, L1-CH06, L1-CH07, L1-CH08, L1-CH09, L1-CH10, L1-CH11, L1-CH12, L2-CH01, L2-CH02, L2-CH09, L2-CH10, L3-CH01, L3-CH09, L3-CH10, L4-CH01, L4-CH09, C-CH01, C-CH02, C-CH03, C-CH04
+**Bane hue (32/73):** L0-CH00, L1-CH01, L1-CH02, L1-CH03, L1-CH04, L1-CH05, L1-CH06, L1-CH07, L1-CH08, L1-CH09, L1-CH10, L1-CH11, L1-CH12, L1-CH13, L1-CH14, L1-CH15, L1-CH16, L1-CH17, L1-CH18, L2-CH01, L2-CH02, L2-CH09, L2-CH10, L3-CH01, L3-CH09, L3-CH10, L4-CH01, L4-CH09, C-CH01, C-CH02, C-CH03, C-CH04
 
-## 📋 Bache hue chapters (47), har ek me kya cover karna hai
+## 📋 Bache hue chapters (41), har ek me kya cover karna hai
 
 ### Level 1: Foundation (`01-level-1-foundation/`)
 - [x] `ch05-strings-files-json-errors.md` (L1-CH05):
@@ -152,36 +152,36 @@ Length: aam taur pe 400-900 lines per chapter. Quality > padding.
   - pipes & redirects, grep/find/wc/sort/uniq
   - processes (ps/top/kill), env vars & PATH, ssh + ssh-keygen, bash scripts, cron
   - **Boss:** `projects/` ka backup script + mini log analysis
-- [ ] `ch13-math-probability-statistics.md` (L1-CH13):
+- [x] `ch13-math-probability-statistics.md` (L1-CH13):
   - probability, conditional probability (LLM = P(next token | context)), distributions
   - Bayes (spam filter), expected value
   - mean/median/mode, variance/std, normal distribution
   - percentiles p50/p95/p99 (latency), correlation vs causation, sampling, `random` se simulations
   - **Boss:** dice/coin simulator + exam-score stats analyzer
-- [ ] `ch14-dsa-bigo-arrays-hashmaps.md` (L1-CH14):
+- [x] `ch14-dsa-bigo-arrays-hashmaps.md` (L1-CH14):
   - Big-O (timing experiments ke saath), arrays, strings, hashmaps/sets, prefix sum
   - LeetCode: #1, #217, #242, #49, #347, #169, #268, #1480, #238
   - **Boss:** 10 problems `projects/dsa/` me, tests ke saath
-- [ ] `ch15-dsa-two-pointers-sliding-window-binary-search.md` (L1-CH15):
+- [x] `ch15-dsa-two-pointers-sliding-window-binary-search.md` (L1-CH15):
   - two pointers (#125, #283, #88, #167)
   - sliding window (#121, #643, #3)
   - sorting (bubble/insertion/merge intuition, `sorted(key=)`, stability)
   - binary search (#704, #35, #278)
-- [ ] `ch16-machine-learning-intro.md` (L1-CH16):
+- [x] `ch16-machine-learning-intro.md` (L1-CH16):
   - rules vs ML, supervised/unsupervised/self-supervised (LLM pretraining), RL (RLHF preview)
   - features/labels, train/val/test, data leakage
   - overfitting/underfitting, bias-variance
   - accuracy/precision/recall/F1, confusion matrix, imbalanced data
   - scikit-learn demo (DecisionTree depth None vs 3)
   - **Boss:** pehla ML model notebook
-- [ ] `ch17-pehla-ai-chatbot.md` (L1-CH17):
+- [x] `ch17-pehla-ai-chatbot.md` (L1-CH17):
   - LLM kya hai, tokens, messages format, system prompt
   - stateless API & history, streaming, usage/cost
   - error handling, stop_reason (refusal, max_tokens), secrets hygiene
   - Days me step-by-step CLI chatbot: single call → memory loop → persona → streaming → /reset /save /exit + usage
   - Day 5: FastAPI `/chat` wrapper ya Streamlit/Gradio UI, provider-agnostic base class
   - Responsible AI preview
-- [ ] `ch18-level-1-boss-checkpoint.md` (L1-CH18):
+- [x] `ch18-level-1-boss-checkpoint.md` (L1-CH18):
   - Level 1 recap, tools table
   - mock interview (Python, Git, Linux, SQL, HTTP, DSA easy, ML, LLM API)
   - industry use cases (HR FAQ bot, ticket triage, SQL reporting, log analysis)
