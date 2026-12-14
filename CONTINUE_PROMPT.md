@@ -120,9 +120,9 @@ Length: aam taur pe 400-900 lines per chapter. Quality > padding.
 
 ## 📊 Status (14 Dec 2026)
 
-**Bane hue (38/73):** L0-CH00, L1-CH01, L1-CH02, L1-CH03, L1-CH04, L1-CH05, L1-CH06, L1-CH07, L1-CH08, L1-CH09, L1-CH10, L1-CH11, L1-CH12, L1-CH13, L1-CH14, L1-CH15, L1-CH16, L1-CH17, L1-CH18, L2-CH01, L2-CH02, L2-CH03, L2-CH04, L2-CH05, L2-CH06, L2-CH07, L2-CH08, L2-CH09, L2-CH10, L3-CH01, L3-CH09, L3-CH10, L4-CH01, L4-CH09, C-CH01, C-CH02, C-CH03, C-CH04
+**Bane hue (41/73):** L0-CH00, L1-CH01, L1-CH02, L1-CH03, L1-CH04, L1-CH05, L1-CH06, L1-CH07, L1-CH08, L1-CH09, L1-CH10, L1-CH11, L1-CH12, L1-CH13, L1-CH14, L1-CH15, L1-CH16, L1-CH17, L1-CH18, L2-CH01, L2-CH02, L2-CH03, L2-CH04, L2-CH05, L2-CH06, L2-CH07, L2-CH08, L2-CH09, L2-CH10, L2-CH11, L2-CH12, L2-CH13, L3-CH01, L3-CH09, L3-CH10, L4-CH01, L4-CH09, C-CH01, C-CH02, C-CH03, C-CH04
 
-## 📋 Bache hue chapters (35), har ek me kya cover karna hai
+## 📋 Bache hue chapters (32), har ek me kya cover karna hai
 
 ### Level 1: Foundation (`01-level-1-foundation/`)
 - [x] `ch05-strings-files-json-errors.md` (L1-CH05):
@@ -215,17 +215,17 @@ Length: aam taur pe 400-900 lines per chapter. Quality > padding.
 - [x] `ch08-dsa-trees-recursion.md` (L2-CH08):
   - recursion (base case, call stack), binary tree, DFS pre/in/post, BFS, BST
   - LeetCode: #104, #226, #100, #101, #102, #98, #235, #230, #543
-- [ ] `ch11-llm-andar-se-kaise-kaam-karta-hai.md` (L2-CH11):
+- [x] `ch11-llm-andar-se-kaise-kaam-karta-hai.md` (L2-CH11):
   - pretraining, scaling, instruction tuning, RLHF/RLAIF
   - context window, knowledge cutoff
   - greedy/temperature/top-k/top-p (NumPy demo; note: Claude ye params reject karta hai, `effort` use hota hai)
   - hallucination, reasoning models, closed vs open, cost per token
-- [ ] `ch12-prompt-engineering.md` (L2-CH12):
+- [x] `ch12-prompt-engineering.md` (L2-CH12):
   - prompt anatomy (role, task, context, format, constraints, examples)
   - zero-shot, few-shot, chain-of-thought, XML tags, JSON output, system prompts
   - f-string templates, test set se prompt iteration, prompt injection preview
   - Claude labs
-- [ ] `ch13-llm-apis-claude-openai-gemini.md` (L2-CH13):
+- [x] `ch13-llm-apis-claude-openai-gemini.md` (L2-CH13):
   - Claude deep-dive: messages, streaming, usage, errors, stop_reason, effort, structured outputs
   - OpenAI/Gemini short examples
   - provider-agnostic wrapper, retries, cost calculator, prompt caching, batches
