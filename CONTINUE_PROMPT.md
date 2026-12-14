@@ -120,9 +120,9 @@ Length: aam taur pe 400-900 lines per chapter. Quality > padding.
 
 ## 📊 Status (14 Dec 2026)
 
-**Bane hue (32/73):** L0-CH00, L1-CH01, L1-CH02, L1-CH03, L1-CH04, L1-CH05, L1-CH06, L1-CH07, L1-CH08, L1-CH09, L1-CH10, L1-CH11, L1-CH12, L1-CH13, L1-CH14, L1-CH15, L1-CH16, L1-CH17, L1-CH18, L2-CH01, L2-CH02, L2-CH09, L2-CH10, L3-CH01, L3-CH09, L3-CH10, L4-CH01, L4-CH09, C-CH01, C-CH02, C-CH03, C-CH04
+**Bane hue (35/73):** L0-CH00, L1-CH01, L1-CH02, L1-CH03, L1-CH04, L1-CH05, L1-CH06, L1-CH07, L1-CH08, L1-CH09, L1-CH10, L1-CH11, L1-CH12, L1-CH13, L1-CH14, L1-CH15, L1-CH16, L1-CH17, L1-CH18, L2-CH01, L2-CH02, L2-CH03, L2-CH04, L2-CH05, L2-CH09, L2-CH10, L3-CH01, L3-CH09, L3-CH10, L4-CH01, L4-CH09, C-CH01, C-CH02, C-CH03, C-CH04
 
-## 📋 Bache hue chapters (41), har ek me kya cover karna hai
+## 📋 Bache hue chapters (38), har ek me kya cover karna hai
 
 ### Level 1: Foundation (`01-level-1-foundation/`)
 - [x] `ch05-strings-files-json-errors.md` (L1-CH05):
@@ -189,18 +189,18 @@ Length: aam taur pe 400-900 lines per chapter. Quality > padding.
   - Teaser link: `../02-level-2-ml-early-genai/ch01-numpy.md`
 
 ### Level 2: ML + Early GenAI (`02-level-2-ml-early-genai/`)
-- [ ] `ch03-scikit-learn-workflow.md` (L2-CH03):
+- [x] `ch03-scikit-learn-workflow.md` (L2-CH03):
   - fit/predict, StandardScaler, OneHotEncoder, ColumnTransformer, Pipeline
   - cross-validation
   - models: linear/logistic, kNN, tree, random forest, k-means
   - metrics + ROC-AUC, GridSearchCV, joblib
   - **Boss:** end-to-end classifier pipeline
-- [ ] `ch04-math-loss-gradient-descent-backprop.md` (L2-CH04):
+- [x] `ch04-math-loss-gradient-descent-backprop.md` (L2-CH04):
   - MSE/MAE/cross-entropy ("surprise" intuition), derivative = slope
   - gradient descent (learning rate, overshoot, local minima, batch/mini-batch/SGD)
   - chain rule, backprop on a tiny computational graph
   - **Boss:** linear + logistic regression from scratch, loss curve ke saath
-- [ ] `ch05-neural-networks.md` (L2-CH05):
+- [x] `ch05-neural-networks.md` (L2-CH05):
   - neuron, activations (sigmoid/ReLU/softmax), layers, forward pass, backprop, epochs/batches
   - dropout/regularization/early stopping, vanishing gradients
   - NumPy NN jo XOR seekhe
