@@ -231,17 +231,17 @@ Length: aam taur pe 400-900 lines per chapter. Quality > padding.
   - OpenAI/Gemini short examples
   - provider-agnostic wrapper, retries, cost calculator, prompt caching, batches
   - **Boss:** multi-provider CLI
-- [ ] `ch14-embeddings-semantic-search.md` (L2-CH14):
+- [x] `ch14-embeddings-semantic-search.md` (L2-CH14):
   - 🌟 Boss = AI Customer Support Agent v0.5 (FAQ brain) + Chat With Your Documents v0.5
   - sentence-transformers, normalize, cosine, NumPy top-k
   - keyword vs semantic search, simple evaluation
   - **Boss:** FAQ semantic search (~30 FAQs)
-- [ ] `ch15-backend-auth-jwt-rate-limiting.md` (L2-CH15):
+- [x] `ch15-backend-auth-jwt-rate-limiting.md` (L2-CH15):
   - authn vs authz, sessions vs tokens, password hashing (`hashlib.pbkdf2_hmac`)
   - JWT anatomy, OAuth 2.0 (auth code + PKCE, client credentials), API keys
   - API versioning, rate limiting (fixed/sliding window, token bucket, pure Python me implement karo)
   - CORS, FastAPI protected endpoint
-- [ ] `ch16-boss-pdf-qa-bot-simple-rag.md` (L2-CH16), 5 din:
+- [x] `ch16-boss-pdf-qa-bot-simple-rag.md` (L2-CH16), 5 din:
   - 🌟 Boss = Chat With Your Documents v1; bonus: Job Assistant v2 (resume vs saved JDs)
   - pypdf load, chunk with overlap, sentence-transformers embed, NumPy/FAISS store
   - top-k retrieve, grounded prompt ("I don't know" handling)
