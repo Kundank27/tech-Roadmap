@@ -4,20 +4,20 @@
 
 | | |
 |---|---|
-| 🔥 Current streak | **0 din** |
-| 🏔️ Longest streak | 0 din |
-| ⭐ XP | **0** / 16410 |
+| 🔥 Current streak | **1 din** |
+| 🏔️ Longest streak | 1 din |
+| ⭐ XP | **40** / 16410 |
 | 🎖️ Rank | **🥚 Noob Explorer** |
-| ⏭️ Next rank | 🐣 Code Cadet (820 XP aur) |
+| ⏭️ Next rank | 🐣 Code Cadet (780 XP aur) |
 
-**Overall:** `░░░░░░░░░░░░░░░░░░░░   0.0%`
+**Overall:** `░░░░░░░░░░░░░░░░░░░░   0.2%`
 
 ## 🗓️ Last 4 weeks
 
 ⬜⬜⬜⬜⬜⬜⬜  
 ⬜⬜⬜⬜⬜⬜⬜  
 ⬜⬜⬜⬜⬜⬜⬜  
-⬜⬜⬜⬜⬜⬜⬜  
+⬜⬜⬜⬜⬜⬜🟩  
 
 ## 🗺️ Level progress
 
