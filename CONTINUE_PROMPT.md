@@ -119,11 +119,11 @@ Length: aam taur pe 400-900 lines per chapter. Quality > padding.
 
 ---
 
-## 📊 Status (14 Dec 2026)
+## 📊 Status (15 Dec 2026)
 
-**Bane hue (41/73):** L0-CH00, L1-CH01, L1-CH02, L1-CH03, L1-CH04, L1-CH05, L1-CH06, L1-CH07, L1-CH08, L1-CH09, L1-CH10, L1-CH11, L1-CH12, L1-CH13, L1-CH14, L1-CH15, L1-CH16, L1-CH17, L1-CH18, L2-CH01, L2-CH02, L2-CH03, L2-CH04, L2-CH05, L2-CH06, L2-CH07, L2-CH08, L2-CH09, L2-CH10, L2-CH11, L2-CH12, L2-CH13, L3-CH01, L3-CH09, L3-CH10, L4-CH01, L4-CH09, C-CH01, C-CH02, C-CH03, C-CH04
+**Bane hue (48/73):** L0-CH00, L1-CH01, L1-CH02, L1-CH03, L1-CH04, L1-CH05, L1-CH06, L1-CH07, L1-CH08, L1-CH09, L1-CH10, L1-CH11, L1-CH12, L1-CH13, L1-CH14, L1-CH15, L1-CH16, L1-CH17, L1-CH18, L2-CH01, L2-CH02, L2-CH03, L2-CH04, L2-CH05, L2-CH06, L2-CH07, L2-CH08, L2-CH09, L2-CH10, L2-CH11, L2-CH12, L2-CH13, L2-CH14, L2-CH15, L2-CH16, L2-CH17, L3-CH01, L3-CH02, L3-CH03, L3-CH04, L3-CH09, L3-CH10, L4-CH01, L4-CH09, C-CH01, C-CH02, C-CH03, C-CH04
 
-## 📋 Bache hue chapters (32), har ek me kya cover karna hai
+## 📋 Bache hue chapters (25 bache), har ek me kya cover karna hai
 
 ### Level 1: Foundation (`01-level-1-foundation/`)
 - [x] `ch05-strings-files-json-errors.md` (L1-CH05):
@@ -247,24 +247,24 @@ Length: aam taur pe 400-900 lines per chapter. Quality > padding.
   - top-k retrieve, grounded prompt ("I don't know" handling)
   - Claude answer with page sources, CLI → Streamlit/Gradio
   - Claude native PDF + citations se comparison, 10-question eval, README
-- [ ] `ch17-level-2-boss-checkpoint.md` (L2-CH17):
+- [x] `ch17-level-2-boss-checkpoint.md` (L2-CH17):
   - recap, tools table, mock interview
   - use cases (support bot, code assistant, document Q&A)
   - time table, next-level checklist, celebration
   - Teaser link: `../03-level-3-genai-engineering/ch01-rag-loading-chunking.md`
 
 ### Level 3: GenAI Engineering (`03-level-3-genai-engineering/`)
-- [ ] `ch02-rag-vector-databases.md` (L3-CH02):
+- [x] `ch02-rag-vector-databases.md` (L3-CH02):
   - ANN (HNSW, IVF), distance metrics
   - FAISS, Chroma, Pinecone, pgvector (SQL), Qdrant/Weaviate/Milvus
   - comparison table, metadata filtering, upserts/re-indexing
   - NumPy baseline → FAISS → Chroma
-- [ ] `ch03-rag-retrieval-reranking-citations.md` (L3-CH03):
+- [x] `ch03-rag-retrieval-reranking-citations.md` (L3-CH03):
   - top-k, thresholds, MMR (implement), query rewriting, multi-query, HyDE
   - cross-encoder reranking, parent-document, context + token budget
   - citations, "I don't know"
   - recall@k / MRR / nDCG Python me
-- [ ] `ch04-langchain-vs-llamaindex.md` (L3-CH04):
+- [x] `ch04-langchain-vs-llamaindex.md` (L3-CH04):
   - framework kab use karein, kab plain Python
   - LangChain (LCEL, retrievers), LlamaIndex (index, query engine)
   - ek hi mini-RAG teeno tareeke se, pros/cons, lock-in
