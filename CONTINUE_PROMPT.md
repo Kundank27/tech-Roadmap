@@ -119,11 +119,11 @@ Length: aam taur pe 400-900 lines per chapter. Quality > padding.
 
 ---
 
-## 📊 Status (15 Dec 2026)
+## 📊 Status (16 Dec 2026)
 
-**Bane hue (48/73):** L0-CH00, L1-CH01, L1-CH02, L1-CH03, L1-CH04, L1-CH05, L1-CH06, L1-CH07, L1-CH08, L1-CH09, L1-CH10, L1-CH11, L1-CH12, L1-CH13, L1-CH14, L1-CH15, L1-CH16, L1-CH17, L1-CH18, L2-CH01, L2-CH02, L2-CH03, L2-CH04, L2-CH05, L2-CH06, L2-CH07, L2-CH08, L2-CH09, L2-CH10, L2-CH11, L2-CH12, L2-CH13, L2-CH14, L2-CH15, L2-CH16, L2-CH17, L3-CH01, L3-CH02, L3-CH03, L3-CH04, L3-CH09, L3-CH10, L4-CH01, L4-CH09, C-CH01, C-CH02, C-CH03, C-CH04
+**Bane hue (51/73):** L0-CH00, L1-CH01, L1-CH02, L1-CH03, L1-CH04, L1-CH05, L1-CH06, L1-CH07, L1-CH08, L1-CH09, L1-CH10, L1-CH11, L1-CH12, L1-CH13, L1-CH14, L1-CH15, L1-CH16, L1-CH17, L1-CH18, L2-CH01, L2-CH02, L2-CH03, L2-CH04, L2-CH05, L2-CH06, L2-CH07, L2-CH08, L2-CH09, L2-CH10, L2-CH11, L2-CH12, L2-CH13, L2-CH14, L2-CH15, L2-CH16, L2-CH17, L3-CH01, L3-CH02, L3-CH03, L3-CH04, L3-CH05, L3-CH06, L3-CH07, L3-CH09, L3-CH10, L4-CH01, L4-CH09, C-CH01, C-CH02, C-CH03, C-CH04
 
-## 📋 Bache hue chapters (25 bache), har ek me kya cover karna hai
+## 📋 Bache hue chapters (22 bache), har ek me kya cover karna hai
 
 ### Level 1: Foundation (`01-level-1-foundation/`)
 - [x] `ch05-strings-files-json-errors.md` (L1-CH05):
@@ -268,18 +268,18 @@ Length: aam taur pe 400-900 lines per chapter. Quality > padding.
   - framework kab use karein, kab plain Python
   - LangChain (LCEL, retrievers), LlamaIndex (index, query engine)
   - ek hi mini-RAG teeno tareeke se, pros/cons, lock-in
-- [ ] `ch05-function-calling-tool-use.md` (L3-CH05):
+- [x] `ch05-function-calling-tool-use.md` (L3-CH05):
   - 🌟 Boss = JARVIS v1 ya AI Customer Support Agent v1 (search_faq, get_order_status, create_ticket); Data Analyst v2 / Paisa Buddy v2 unlock
   - concept (manager delegates), JSON schema
   - full manual Claude tool-use loop, parallel tool calls, is_error, strict
   - security (validate, allowlist, never eval), tool design
   - MCP (Model Context Protocol) intro
-- [ ] `ch06-ai-agents-react-planning-memory.md` (L3-CH06):
+- [x] `ch06-ai-agents-react-planning-memory.md` (L3-CH06):
   - 🌟 JARVIS v2 (planning + long-term memory)
   - workflow vs agent, ReAct, plan-and-execute, reflection
   - memory types, stopping conditions, cost limits, human-in-the-loop
   - scratch se ReAct research agent with Claude tools
-- [ ] `ch07-multi-agent-langgraph-crewai-autogen.md` (L3-CH07):
+- [x] `ch07-multi-agent-langgraph-crewai-autogen.md` (L3-CH07):
   - 🌟 AI Customer Support Agent v2 (router → FAQ / order / escalation agents)
   - multi-agent kab madad karta hai, kab nuksan
   - patterns: supervisor, router, hierarchical, debate
